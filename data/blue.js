@@ -170,7 +170,7 @@ export const category_blue = {
             id: "tool-pinstress",
             name: "Pin Badge",
             wiki: "https://hollowknight.wiki/w/Pin_Badge",
-            act: 2,
+            act: 3,
             position: 21
         }
     ]
