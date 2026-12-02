@@ -77,7 +77,7 @@ function create_icon(definition) {
 
 function create_text(content = "") {
     const container = document.createElement("span");
-    const pattern = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)|:([a-z_]+):/g;
+    const pattern = /\[([^\]]+)\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)|:([a-z_]+):/g;
 
     let last_index = 0;
     let match;

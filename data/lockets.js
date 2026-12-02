@@ -28,7 +28,7 @@ export const category_lockets = {
 
         {
             id: "locket-flintbeetles",
-            name: "Reward for completing the [Volatile Flintbeetles] wish",
+            name: "Reward for completing the [Volatile Flintbeetles](https://hollowknight.wiki/w/Volatile_Flintbeetles) wish",
             act: 1,
             position: 4
         },
