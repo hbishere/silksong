@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Silksong Checklist</title>
+    <link rel="icon" sizes="32x32" href="./assets/favicon.png">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Silksong Checklist</h1>
+        
+        <label for="act-select">Current Act</label>
+        <br><select id="act-select">
+            <option value="1">Act 1</option>
+            <option value="2">Act 2</option>
+            <option value="3">Act 3</option>
+        </select><br><br>
+
+        <span aria-live="polite" id="progress-text">0% Complete</span><br>
+        <progress id="progress-bar" value="0" max="100"></progress>
+    </header>
+    
+    <main>
+        <div id="checklist"></div>
+    </main>
+    
+    <script type="module" src="js/app.js"></script>
+
+    <footer>
+        <pre>
+            Icons and data from the <a href="https://hollowknight.wiki/">Hollow Knight Wiki</a>
+            Inspired by <a href="https://hollowknightchecklist.com/">nebulatron's Hollow Knight checklist</a>
+        </pre>
+    </footer>
+</body>
+</html>
